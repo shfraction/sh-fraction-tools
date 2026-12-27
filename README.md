@@ -10,15 +10,15 @@ Reference implementation and defensive engineering toolkit accompanying the pape
 
 ## Core Thesis: The Zero-Context, Zero-Gradient Hard-Core Principle
 
-Worst-case NP-hardness only protects **isolated, unguided mathematical cores** (c = ∅, \(\nabla_V B = 0\)). Whenever deployed software or hardware leaks auxiliary context c (timing, power traces, electromagnetic emissions, compiler idioms) or intermediate verifier feedback \(\nabla_V B > 0\) (verbose errors, partial oracle responses), learned Minimum Description Length (MDL) compressors can build polynomial-time structural bridges without breaking the underlying cryptographic mathematics.
+Worst-case NP-hardness only protects **isolated, unguided mathematical cores** (c = ∅, \(∇_V B = 0)). Whenever deployed software or hardware leaks auxiliary context c (timing, power traces, electromagnetic emissions, compiler idioms) or intermediate verifier feedback \(∇_V B > 0) (verbose errors, partial oracle responses), learned Minimum Description Length (MDL) compressors can build polynomial-time structural bridges without breaking the underlying cryptographic mathematics.
 
-* **Ideal Post-Quantum Lattices (Pure Module-LWE, μ ≈ 0.99):** Masked by Gaussian/binomial noise with zero auxiliary context (c = ∅) and zero intermediate gradient (\(\nabla_V B = 0\)), remaining anchored on the intractable hard core.
-* **Deployed Implementations (μ ≈ 0.25--0.43):** Hardware telemetry and non-constant-time execution create deterministic mutual information \(I^T(w : c \mid x) > 0\), exposing a compressible bridge to AI-driven cryptanalysis.
+* **Ideal Post-Quantum Lattices (Pure Module-LWE, μ ≈ 0.99):** Masked by Gaussian/binomial noise with zero auxiliary context (c = ∅) and zero intermediate gradient (\(∇_V B = 0)), remaining anchored on the intractable hard core.
+* **Deployed Implementations (μ ≈ 0.25--0.43):** Hardware telemetry and non-constant-time execution create deterministic mutual information \ (I^T(w : c | x) > 0), exposing a compressible bridge to AI-driven cryptanalysis.
 
 ## Bridge-Gradient Security Engineering (BGSE)
 
-1. **Context-Channel Minimization (\(I^T(w : c \mid x) \to 0\)):** Audit implementations with neural mutual-information estimators over timing, power, and EM traces; enforce constant-time execution and masking until leakage drops below the noise floor.
-2. **Gradient Starvation (\(\nabla_V B(s_i) \to 0\)):** Eliminate partial oracle responses (padding errors, differential timing, intermediate state leaks) so an attacker's solver receives zero intermediate gradient signal (γ → 0).
+1. **Context-Channel Minimization (\(I (I^T(w : c | x) -> 0)):** Audit implementations with neural mutual-information estimators over timing, power, and EM traces; enforce constant-time execution and masking until leakage drops below the noise floor.
+2. **Gradient Starvation (\(∇_V B(s_i) -> 0)):** Eliminate partial oracle responses (padding errors, differential timing, intermediate state leaks) so an attacker's solver receives zero intermediate gradient signal (γ → 0).
 3. **Defensive Formal Verification (μ ≈ 0.14):** Use high-modularity proof swarms (e.g., Lean 4 / Rocq) defensively to machine-verify constant-time invariants before deployment.
 
 ## Quickstart (`sh_fraction_tools.py`)
