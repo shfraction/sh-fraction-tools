@@ -12,7 +12,7 @@ Reference implementation and defensive engineering toolkit accompanying the pape
 
 Worst-case NP-hardness only protects **isolated, unguided mathematical cores** (c = ∅, \(∇_V B = 0)). Whenever deployed software or hardware leaks auxiliary context c (timing, power traces, electromagnetic emissions, compiler idioms) or intermediate verifier feedback \(∇_V B > 0) (verbose errors, partial oracle responses), learned Minimum Description Length (MDL) compressors can build polynomial-time structural bridges without breaking the underlying cryptographic mathematics.
 
-* **Ideal Post-Quantum Lattices (Pure Module-LWE, μ ≈ 0.99):** Masked by Gaussian/binomial noise with zero auxiliary context (c = ∅) and zero intermediate gradient (\(∇_V B = 0)), remaining anchored on the intractable hard core.
+* **Ideal Post-Quantum Lattices (Pure Module-LWE, μ ≈ 0.99):** Masked by Gaussian/binomial noise with zero auxiliary context (c = ∅) and zero intermediate gradient (∇_V B = 0), remaining anchored on the intractable hard core.
 * **Deployed Implementations (μ ≈ 0.25--0.43):** Hardware telemetry and non-constant-time execution create deterministic mutual information (I^T(w : c | x) > 0), exposing a compressible bridge to AI-driven cryptanalysis.
 
 ## Bridge-Gradient Security Engineering (BGSE)
