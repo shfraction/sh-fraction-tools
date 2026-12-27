@@ -17,7 +17,7 @@ Worst-case NP-hardness only protects **isolated, unguided mathematical cores** (
 
 ## Bridge-Gradient Security Engineering (BGSE)
 
-1. **Context-Channel Minimization (I(I^T(w : c | x) -> 0):** Audit implementations with neural mutual-information estimators over timing, power, and EM traces; enforce constant-time execution and masking until leakage drops below the noise floor.
+1. **Context-Channel Minimization (I^T(w : c | x) -> 0):** Audit implementations with neural mutual-information estimators over timing, power, and EM traces; enforce constant-time execution and masking until leakage drops below the noise floor.
 2. **Gradient Starvation (\(∇_V B(s_i) -> 0)):** Eliminate partial oracle responses (padding errors, differential timing, intermediate state leaks) so an attacker's solver receives zero intermediate gradient signal (γ → 0).
 3. **Defensive Formal Verification (μ ≈ 0.14):** Use high-modularity proof swarms (e.g., Lean 4 / Rocq) defensively to machine-verify constant-time invariants before deployment.
 
