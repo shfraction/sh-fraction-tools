@@ -1,10 +1,10 @@
 # `sh-fraction-tools` — Structural Hardness Fraction & Bridge-Gradient Security Engineering
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org)]([https://doi.org/10.5281/zenodo.25694274])
 
 Reference implementation and defensive engineering toolkit accompanying the paper:  
 **"The Structural Hardness Fraction: Algorithmic Information, Context-Bounded Learning, and the Practical P vs. NP Gap"**  
-**Full Preprint (Zenodo):** https://doi.org
+**Full Preprint (Zenodo):**https://doi.org/10.5281/zenodo.25694274
 
 ---
 
